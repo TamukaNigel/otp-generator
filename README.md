@@ -164,6 +164,11 @@ purposes. It is not a production-ready authentication system.
 - Vite Documentation
 - MDN Web Docs
 
+## Live Demo
+
+[View OTP Generator]
+[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?logo=vercel)](https://otp-generator-rosy.vercel.app/)
+
 ## Author
 
 **Tamuka Nigel Samuriwo**
